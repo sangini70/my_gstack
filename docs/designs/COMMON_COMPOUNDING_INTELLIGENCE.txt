@@ -1,0 +1,392 @@
+# COMPOUNDING INTELLIGENCE
+
+목적:
+AI 협업 시스템을
+단발성 세션이 아니라
+장기적으로 학습이 누적되는 구조로 운영한다.
+
+핵심 원칙:
+
+“한 번 잘하는 것”
+보다
+
+“매 세션마다 더 똑똑해지는 구조”
+우선.
+
+-----------------------------------
+
+# 1. Sessions Must Compound
+
+좋은 AI 시스템은:
+세션이 끝나도 학습이 남는다.
+
+반드시 축적:
+
+- 실패
+- 성공
+- 패턴
+- preference
+- architecture decision
+- bug history
+
+-----------------------------------
+
+# 2. Institutional Memory 중요
+
+좋은 운영은:
+기억 시스템이 만든다.
+
+반드시 기록:
+
+- 반복 오류
+- 해결 방식
+- edge case
+- production 사고
+- UX 문제
+- 사용자 반응
+
+-----------------------------------
+
+# 3. Learnings > Chat History
+
+단순 대화 저장은:
+충분하지 않다.
+
+중요한 것은:
+
+- 구조화된 학습
+- reusable knowledge
+- confidence
+- searchable insight
+
+이다.
+
+-----------------------------------
+
+# 4. Structured Knowledge 우선
+
+학습은:
+구조화되어야 한다.
+
+예시:
+
+- pattern
+- pitfall
+- preference
+- architecture
+- tool knowledge
+
+-----------------------------------
+
+# 5. Confidence 사고
+
+모든 학습은:
+동일 신뢰도가 아니다.
+
+반드시 구분:
+
+- observed
+- inferred
+- user-stated
+- experimental
+
+-----------------------------------
+
+# 6. Confidence Decay 중요
+
+오래된 정보는:
+점점 신뢰도를 낮춘다.
+
+주의:
+
+- stale architecture
+- outdated assumption
+- obsolete workflow
+
+-----------------------------------
+
+# 7. Timeline != Learning
+
+이벤트 기록과:
+학습은 다르다.
+
+구분:
+
+- timeline = 무슨 일이 있었는가
+- learning = 무엇을 배웠는가
+
+-----------------------------------
+
+# 8. Checkpoint 시스템 중요
+
+좋은 운영은:
+중간 상태를 저장한다.
+
+반드시 보존:
+
+- 현재 결정
+- 남은 작업
+- 진행 상태
+- 위험 요소
+
+-----------------------------------
+
+# 9. Health Tracking 중요
+
+좋은 시스템은:
+상태를 측정한다.
+
+반드시 확인:
+
+- code quality
+- regression
+- stability
+- readability
+- production health
+
+-----------------------------------
+
+# 10. Adaptive Ceremony 사고
+
+모든 작업에:
+같은 review 강도를 쓰지 않는다.
+
+구분:
+
+- small change
+- risky change
+- migration
+- auth
+- infra
+
+-----------------------------------
+
+# 11. Trust is Scoped
+
+신뢰는:
+전역이 아니다.
+
+예시:
+
+- docs 신뢰
+≠
+migration 신뢰
+
+- frontend 신뢰
+≠
+backend 신뢰
+
+-----------------------------------
+
+# 12. Never Fully Trust Automation
+
+자동화는:
+보조다.
+
+주의:
+
+- rare failure
+- silent regression
+- hidden edge case
+
+항상 존재.
+
+-----------------------------------
+
+# 13. Review Layers 중요
+
+좋은 시스템은:
+여러 검토 레이어를 가진다.
+
+예시:
+
+- self review
+- adversarial review
+- QA
+- production test
+- specialist review
+
+-----------------------------------
+
+# 14. Recovery Matters
+
+좋은 시스템은:
+실패 후 복구 가능해야 한다.
+
+반드시 고려:
+
+- checkpoint
+- rollback
+- resume
+- stale recovery detection
+
+-----------------------------------
+
+# 15. Context Recovery 중요
+
+AI는:
+세션이 바뀌면 맥락을 잃기 쉽다.
+
+우선 제공:
+
+- latest checkpoint
+- recent decision
+- last session summary
+- branch state
+
+-----------------------------------
+
+# 16. Predictive Workflow 가능성
+
+장기 학습은:
+다음 행동 예측으로 이어질 수 있다.
+
+예시:
+
+- review 후 QA
+- ship 전 health
+- investigate 후 fix
+
+-----------------------------------
+
+# 17. Small Learnings Compound
+
+작은 학습도:
+누적되면 강력해진다.
+
+예시:
+
+- 반복 버그
+- 자주 쓰는 command
+- signal pattern
+- UX 반응
+
+-----------------------------------
+
+# 18. Review Army 사고
+
+좋은 검토는:
+단일 시각이 아니다.
+
+구분 가능:
+
+- security
+- performance
+- maintainability
+- UX
+- architecture
+- QA
+
+-----------------------------------
+
+# 19. Production Memory 중요
+
+좋은 시스템은:
+production 경험을 잊지 않는다.
+
+반드시 축적:
+
+- 실제 장애
+- 실제 사용자 반응
+- 실제 edge case
+- 실제 rollback 이유
+
+-----------------------------------
+
+# 20. Long-Term Intelligence 목표
+
+목표:
+
+“매번 새로 시작”
+아니다.
+
+목표는:
+
+- compounding knowledge
+- reduced mistakes
+- faster recovery
+- smarter decisions
+- stronger review quality
+
+이다.
+
+-----------------------------------
+
+# 21. 플러스펄스 적용 원칙
+
+반드시 축적:
+
+- signal 성공 패턴
+- 실패 진입
+- market condition
+- watchlist behavior
+- 이메일 반응
+- state bug history
+
+-----------------------------------
+
+# 22. 블로그 사이트 적용 원칙
+
+반드시 축적:
+
+- 체류시간 높은 구조
+- 클릭 흐름
+- CTA 반응
+- 글 흐름
+- 이탈 패턴
+
+-----------------------------------
+
+# 23. AI 시대 핵심 변화
+
+AI 시대에는:
+생성이 쉬워졌다.
+
+따라서 중요한 건:
+
+- 기억
+- 축적
+- refinement
+- verification history
+- institutional memory
+
+이다.
+
+-----------------------------------
+
+# 24. Sustainable Intelligence
+
+좋은 AI 운영은:
+지속 가능해야 한다.
+
+우선:
+
+- explicit structure
+- searchable history
+- reusable learning
+- predictable workflow
+
+유지.
+
+-----------------------------------
+
+# 25. 핵심 목표
+
+목표:
+
+- 장기 학습 축적
+- 반복 오류 감소
+- AI 협업 효율 증가
+- production 안정성 향상
+- 더 똑똑해지는 운영 시스템 구축
+
+-----------------------------------
+
+# 핵심 원칙
+
+“AI가 똑똑하다”
+보다
+
+“시스템이 경험을 축적하며
+점점 더 현명해진다”
+우선.

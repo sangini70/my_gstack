@@ -1,0 +1,383 @@
+# DOCUMENTATION SYSTEM
+
+목적:
+문서를
+“나중에 적는 설명”
+이 아니라
+
+프로젝트 이해와 운영의 핵심 시스템으로 만든다.
+
+핵심 원칙:
+
+“문서 작성”
+보다
+
+“정확한 이해와 전달 구조”
+우선.
+
+-----------------------------------
+
+# 1. Research Before Writing
+
+좋은 문서는:
+좋은 조사에서 나온다.
+
+문서 작성 전 반드시 확인:
+
+- 실제 코드
+- 실제 구조
+- 실제 흐름
+- 실제 dependency
+- 실제 edge case
+
+주의:
+추측 기반 문서 작성 금지.
+
+-----------------------------------
+
+# 2. Documentation is Understanding
+
+문서는:
+설명이 아니다.
+
+이해 과정이다.
+
+좋은 문서는:
+
+- 구조 이해
+- 흐름 이해
+- trade-off 이해
+- 운영 이해
+
+를 만든다.
+
+-----------------------------------
+
+# 3. Separate Knowledge Types
+
+모든 설명을:
+한 문서에 섞지 않는다.
+
+반드시 분리:
+
+- tutorial
+- how-to
+- reference
+- explanation
+
+-----------------------------------
+
+# 4. Tutorial != Reference
+
+튜토리얼은:
+학습용이다.
+
+reference는:
+사실 기반 명세다.
+
+혼합 금지.
+
+-----------------------------------
+
+# 5. Explanation != How-To
+
+how-to는:
+작업 수행 목적이다.
+
+explanation은:
+왜 그렇게 설계되었는가 설명한다.
+
+-----------------------------------
+
+# 6. Fast First Success 중요
+
+좋은 튜토리얼은:
+빠르게 결과를 보여준다.
+
+원칙:
+
+- 초반에 실제 결과
+- 눈에 보이는 변화
+- 즉시 동작 확인
+
+우선.
+
+-----------------------------------
+
+# 7. Documentation as UX
+
+문서도:
+UX다.
+
+좋은 문서는:
+
+- 빠르게 이해되고
+- 쉽게 찾을 수 있고
+- 피로하지 않으며
+- 흐름이 자연스럽다
+
+-----------------------------------
+
+# 8. Discoverability 중요
+
+좋은 문서는:
+찾을 수 있어야 한다.
+
+반드시 유지:
+
+- clear naming
+- index structure
+- related links
+- navigation flow
+
+-----------------------------------
+
+# 9. Cross-Linking 중요
+
+문서는:
+고립되면 죽는다.
+
+반드시 연결:
+
+- related concepts
+- related guides
+- related architecture
+- next step
+
+-----------------------------------
+
+# 10. Reference Must Be Accurate
+
+reference 문서는:
+정확성이 가장 중요하다.
+
+반드시 포함:
+
+- 실제 parameter
+- 실제 type
+- 실제 constraint
+- 실제 default
+- 실제 behavior
+
+-----------------------------------
+
+# 11. Explanation Must Include Trade-Offs
+
+좋은 explanation은:
+trade-off를 숨기지 않는다.
+
+반드시 설명:
+
+- 왜 이 선택을 했는가
+- 무엇을 포기했는가
+- 어떤 문제가 해결되는가
+
+-----------------------------------
+
+# 12. How-To Must Be Actionable
+
+how-to는:
+즉시 실행 가능해야 한다.
+
+반드시 포함:
+
+- exact command
+- exact path
+- expected result
+- verification step
+
+-----------------------------------
+
+# 13. Tutorials Must Build Confidence
+
+좋은 튜토리얼은:
+사용자 자신감을 만든다.
+
+결과:
+
+- “동작한다”
+- “이해했다”
+- “다음 단계 가능하다”
+
+느낌 제공.
+
+-----------------------------------
+
+# 14. Documentation Mirrors Architecture
+
+좋은 문서 구조는:
+좋은 시스템 구조를 반영한다.
+
+주의:
+
+- fake abstraction
+- outdated naming
+- broken hierarchy
+- dead section
+
+-----------------------------------
+
+# 15. Documentation Drift 위험
+
+문서는:
+시간이 지나면 틀어진다.
+
+반드시 점검:
+
+- stale examples
+- outdated commands
+- removed feature
+- renamed module
+
+-----------------------------------
+
+# 16. Real Examples 우선
+
+예시는:
+실제로 동작해야 한다.
+
+우선:
+
+- runnable command
+- actual output
+- realistic scenario
+
+사용.
+
+-----------------------------------
+
+# 17. Knowledge Compression 중요
+
+좋은 문서는:
+복잡함을 압축한다.
+
+목표:
+
+- 빠른 이해
+- 낮은 cognitive load
+- 핵심 전달
+- 빠른 recovery
+
+-----------------------------------
+
+# 18. Documentation Enables Recovery
+
+좋은 문서는:
+복구를 가능하게 한다.
+
+예시:
+
+- context recovery
+- onboarding
+- interrupted workflow recovery
+- architecture understanding
+
+-----------------------------------
+
+# 19. Documentation is Institutional Memory
+
+문서는:
+프로젝트 기억 시스템이다.
+
+반드시 축적:
+
+- architecture decision
+- known issue
+- trade-off
+- operational learning
+
+-----------------------------------
+
+# 20. Reader-First 사고
+
+문서 기준은:
+작성자가 아니다.
+
+독자다.
+
+질문:
+
+- 처음 보는 사람이 이해하는가
+- 실제로 따라할 수 있는가
+- 피로하지 않은가
+
+-----------------------------------
+
+# 21. 플러스펄스 적용 원칙
+
+반드시 문서화:
+
+- signal 구조
+- ENTRY/WAIT 기준
+- state transition
+- alert flow
+- bug history
+- production issue
+
+-----------------------------------
+
+# 22. 블로그 사이트 적용 원칙
+
+반드시 문서화:
+
+- HUB 구조
+- flow algorithm
+- CTA 흐름
+- retention 구조
+- SEO 구조
+
+-----------------------------------
+
+# 23. AI 시대 핵심 변화
+
+AI 시대에는:
+생성이 쉬워졌다.
+
+따라서 더 중요한 건:
+
+- 정확성
+- 구조화
+- discoverability
+- knowledge quality
+- explanation quality
+
+이다.
+
+-----------------------------------
+
+# 24. Sustainable Documentation
+
+좋은 문서는:
+계속 살아남는다.
+
+우선:
+
+- maintainability
+- searchable structure
+- explicit naming
+- linked knowledge
+
+유지.
+
+-----------------------------------
+
+# 25. 핵심 목표
+
+목표:
+
+- 빠른 이해
+- 정확한 전달
+- onboarding 속도 향상
+- context recovery 향상
+- AI 협업 효율 증가
+
+-----------------------------------
+
+# 핵심 원칙
+
+“문서를 많이 만든다”
+보다
+
+“정확하고 연결되며
+빠르게 이해 가능한 지식 구조”
+우선.
