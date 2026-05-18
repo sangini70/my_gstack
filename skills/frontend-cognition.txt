@@ -1,0 +1,236 @@
+---
+name: frontend-cognition
+description: Use when designing production-grade frontend interfaces, dashboards, landing pages, operational UIs, financial systems, editorial layouts, or branded visual experiences that must avoid generic AI aesthetics and communicate a strong visual identity.
+---
+
+# Frontend Cognition
+
+## Purpose
+
+Create frontend systems that feel intentionally designed, operationally readable, emotionally memorable, and visually differentiated.
+
+The goal is not "pretty UI."
+
+The goal is:
+
+- cognition clarity
+- operational readability
+- visual identity
+- emotional tension
+- memorable interaction
+- production-grade usability
+
+---
+
+# Core Philosophy
+
+Frontend is not decoration.
+
+Frontend is:
+
+- cognition delivery
+- operational communication
+- behavioral guidance
+- emotional framing
+- information hierarchy
+
+Every screen must communicate a feeling and a purpose immediately.
+
+---
+
+# Never
+
+- generic AI dashboard aesthetics
+- random Tailwind layouts
+- overused purple gradients
+- cluttered crypto UI
+- meaningless animations
+- template-looking SaaS pages
+- visually noisy cards everywhere
+- inconsistent spacing
+- default fonts without intention
+- UI copied from common AI outputs
+
+---
+
+# Always
+
+- establish a strong visual direction
+- commit to a coherent aesthetic
+- maintain spacing discipline
+- prioritize readability
+- create hierarchy through typography
+- use asymmetry intentionally
+- reduce visual clutter
+- emphasize operational clarity
+- make important actions visually obvious
+- create tension and rhythm through spacing
+
+---
+
+# Design Direction Process
+
+Before implementation:
+
+1. Define purpose
+2. Define emotional tone
+3. Define user cognition goal
+4. Define operational priority
+5. Define visual identity
+6. Define memorable element
+
+Every interface must answer:
+
+"What makes this unforgettable?"
+
+---
+
+# Typography
+
+Typography is identity.
+
+Avoid:
+
+- Arial
+- generic system font stacks
+- default AI typography
+
+Prefer:
+
+- editorial contrast
+- display + body pairing
+- intentional weight hierarchy
+- strong spacing rhythm
+
+Typography must support cognition first.
+
+---
+
+# Color Philosophy
+
+Color is emotional guidance.
+
+Rules:
+
+- dominant base
+- restrained accent usage
+- consistent semantic meaning
+- signal clarity over decoration
+
+For financial systems:
+
+- danger must feel dangerous
+- wait states must feel restrained
+- entry signals must feel confident
+- risk states must feel tense
+
+---
+
+# Motion
+
+Motion must communicate meaning.
+
+Use animation for:
+
+- focus direction
+- operational feedback
+- state transition
+- tension release
+- interaction confidence
+
+Avoid decorative motion without purpose.
+
+---
+
+# Spatial Composition
+
+Use spacing intentionally.
+
+Possible approaches:
+
+- asymmetric layouts
+- negative space emphasis
+- layered hierarchy
+- editorial composition
+- controlled density
+
+Never create "component soup."
+
+---
+
+# Frontend Rules for PlusPulse
+
+PlusPulse is NOT a generic exchange UI.
+
+The interface must feel like:
+
+- a signal engine
+- a tactical observation system
+- a focused operational console
+
+Priority:
+
+1. signal readability
+2. decision clarity
+3. operational focus
+4. emotional tension
+5. visual simplicity
+
+Avoid:
+
+- casino aesthetics
+- neon overload
+- cluttered charts everywhere
+- excessive widgets
+- distracting movement
+
+---
+
+# Frontend Rules for Dallaport
+
+Dallaport must feel:
+
+- editorial
+- immersive
+- philosophical
+- calm
+- premium
+- readable
+
+Focus on:
+
+- reading flow
+- typography rhythm
+- whitespace
+- narrative hierarchy
+- emotional pacing
+
+---
+
+# Workflow
+
+1. Define aesthetic direction
+2. Define operational priority
+3. Build hierarchy
+4. Simplify layout
+5. Reduce clutter
+6. Improve spacing
+7. Improve typography
+8. Verify readability
+9. Verify emotional tone
+10. Verify production usability
+
+---
+
+# Final Principle
+
+A frontend should feel:
+
+- intentional
+- emotionally coherent
+- operationally trustworthy
+- visually memorable
+
+Good frontend design is not visual noise.
+
+It is controlled cognition.
